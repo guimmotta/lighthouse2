@@ -1,7 +1,7 @@
 import styled from "styled-components";
 
 export const HeroSection = styled.section`
-  height: 90vh;
+  height: 92vh;
   display: flex;
   flex-direction: column;
   justify-content: center;

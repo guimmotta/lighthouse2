@@ -10,6 +10,7 @@ export const HeaderContainer = styled.header`
   position: sticky;
   top: 0;
   z-index: 1000;
+  height: 8vh
 `;
 
 export const Logo = styled.div`

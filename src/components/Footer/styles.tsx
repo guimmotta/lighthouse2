@@ -1,7 +1,8 @@
 import styled from "styled-components";
 
 export const FooterContainer = styled.footer`
-  background: #00264d;
+  background: #000;
+  height: 8vh;
   color: white;
   text-align: center;
   padding: 1.5rem;
